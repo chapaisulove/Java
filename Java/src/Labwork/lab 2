@@ -1,0 +1,78 @@
+
+// Demonstration of OOP Principles in Java
+
+// 1. Abstraction
+abstract class Animal {
+    // Abstract method
+    abstract void makeSound();
+
+    // Normal method
+    void sleep() {
+        System.out.println("Animal is sleeping.");
+    }
+}
+
+// 2. Inheritance
+class Dog extends Animal {
+
+    // 3. Encapsulation
+    private String name;
+
+    // Constructor
+    Dog(String name) {
+        this.name = name;
+    }
+
+    // Getter method
+    public String getName() {
+        return name;
+    }
+
+    // Setter method
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    // 4. Polymorphism (Method Overriding)
+    @Override
+    void makeSound() {
+        System.out.println(name + " says: Woof Woof!");
+    }
+}
+
+// Another child class
+class Cat extends Animal {
+
+    @Override
+    void makeSound() {
+        System.out.println("Cat says: Meow Meow!");
+    }
+}
+
+// Main class
+public class OOPDemo {
+    public static void main(String[] args) {
+
+        // Creating objects
+        Dog dog = new Dog("Tommy");
+        Cat cat = new Cat();
+
+        // Encapsulation
+        System.out.println("Dog Name: " + dog.getName());
+
+        dog.setName("Rocky");
+        System.out.println("Updated Dog Name: " + dog.getName());
+
+        // Polymorphism
+        Animal animal1 = dog;
+        Animal animal2 = cat;
+
+        animal1.makeSound();
+        animal2.makeSound();
+
+        // Abstraction
+        animal1.sleep();
+        animal2.sleep();
+    }
+}
+
