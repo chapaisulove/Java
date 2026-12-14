@@ -29,7 +29,6 @@ public class Calculator {
             int b = Integer.parseInt(t2.getText());
             result.setText("Result: " + (a + b));
         });
-git
         f.add(l1);
         f.add(t1);
         f.add(l2);
