@@ -29,25 +29,7 @@ public class Calculator {
             int b = Integer.parseInt(t2.getText());
             result.setText("Result: " + (a + b));
         });
-
-        sub.addActionListener(e -> {
-            int a = Integer.parseInt(t1.getText());
-            int b = Integer.parseInt(t2.getText());
-            result.setText("Result: " + (a - b));
-        });
-
-        mul.addActionListener(e -> {
-            int a = Integer.parseInt(t1.getText());
-            int b = Integer.parseInt(t2.getText());
-            result.setText("Result: " + (a * b));
-        });
-
-        div.addActionListener(e -> {
-            int a = Integer.parseInt(t1.getText());
-            int b = Integer.parseInt(t2.getText());
-            result.setText("Result: " + (a / b));
-        });
-
+git
         f.add(l1);
         f.add(t1);
         f.add(l2);
